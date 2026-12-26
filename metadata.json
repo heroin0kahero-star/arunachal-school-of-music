@@ -1,0 +1,6 @@
+{
+  "name": "Arunachal School of Music",
+  "description": "Learn, Play, Inspire! Western and contemporary music conservatory in Sector C, Kime Paka Colony, Bank Tinali, Itanagar, Arunachal Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
